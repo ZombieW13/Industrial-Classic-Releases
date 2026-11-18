@@ -8,11 +8,13 @@ the private development source repository.
 
 ## Current release
 
-The current Public Stable Alpha, [`A.14.0`](https://github.com/ZombieW13/Industrial-Classic-Releases/releases/tag/A.14.0),
+The current Public Stable Alpha, [`A.24.0`](https://github.com/ZombieW13/Industrial-Classic-Releases/releases/tag/A.24.0),
 is available. Download it only from this repository's
 [Releases page](https://github.com/ZombieW13/Industrial-Classic-Releases/releases/latest).
 
-Launcher revision 3 is included. Existing installations should open the IC Launcher, update the Launcher first, then update/repair the mod.
+Launcher revision 3 is reused unchanged. Existing V3 installations should use Update/Repair for the mod; older Launcher revisions must update the Launcher first.
+
+A.24.0 includes the validated development milestones A.15.0–A.24.0. The intermediate milestones have no separate public binaries.
 
 Do not download builds obtained from third-party sources.
 
@@ -28,13 +30,13 @@ Do not download builds obtained from third-party sources.
 
 Each approved release may contain:
 
-- `IndustrialClassic-A.<sprint>.<revision>.jar` — Fabric mod;
+- `IndustrialClassic-A.<milestone>.<revision>.jar` — Fabric mod;
 - `IndustrialClassic-Launcher-Setup-<revision>.exe` — recommended Windows installer;
 - `IndustrialClassic-Launcher-<revision>-win-x64.zip` — portable Launcher package;
 - `IndustrialClassic-Launcher-<revision>.exe` — executable used by Launcher updates;
 - `IndustrialClassic-Launcher-Updater.exe` — transactional update helper;
-- `IndustrialClassic-Server-A.<sprint>.<revision>.zip` — dedicated-server package;
-- `manifest-A.<sprint>.<revision>.json` and `manifest-stable.json` — verified distribution manifests;
+- `IndustrialClassic-Server-A.<milestone>.<revision>.zip` — dedicated-server package;
+- `manifest-A.<milestone>.<revision>.json` and `manifest-stable.json` — verified distribution manifests;
 - `checksums.sha256` — SHA-256 hashes for every published asset.
 
 The public executables are not digitally signed. Verify downloads against
@@ -65,12 +67,13 @@ repositório contém somente releases, manifestos, checksums, notas e licenças;
 ele não contém nem espelha o repositório privado de desenvolvimento.
 
 O Alpha Public Stable atual,
-[`A.14.0`](https://github.com/ZombieW13/Industrial-Classic-Releases/releases/tag/A.14.0),
+[`A.24.0`](https://github.com/ZombieW13/Industrial-Classic-Releases/releases/tag/A.24.0),
 está disponível para Minecraft `26.3`, Java `25`, Fabric Loader `0.19.5` e
 Fabric API `0.161.0+26.3`. Baixe-o somente pela página oficial de
 [Releases](https://github.com/ZombieW13/Industrial-Classic-Releases/releases/latest).
 Use preferencialmente o instalador `IndustrialClassic-Launcher-Setup-3.exe` e
 confira todo download com o arquivo `checksums.sha256` da mesma release.
+O Launcher V3 foi reutilizado sem alteração: quem já está na V3 usa Atualizar/Reparar para o mod; revisões anteriores atualizam o Launcher primeiro. A.24.0 acumula os marcos A.15.0–A.24.0, sem binários intermediários separados.
 
 O Launcher usa uma instância isolada e deixa a autenticação Microsoft e a ação
 final de jogar no Minecraft Launcher oficial. Ao solicitar suporte, compartilhe
